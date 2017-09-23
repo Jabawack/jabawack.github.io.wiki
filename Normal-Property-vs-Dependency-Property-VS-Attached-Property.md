@@ -1,4 +1,4 @@
-# Property vs Dependency Property 
+# Property
 
 the value of a normal .NET property is **read directly** from a private member in your class
 
