@@ -44,7 +44,10 @@ The DependencyProperty is a property that **can** be bound **dynamically**
 			throw new ArgumentException("MyProperty cannot be null.");
 		}
 	}
+
 [Original Article](https://blogs.msdn.microsoft.com/cstein/2008/10/29/normal-properties-vs-dependency-properties/)
+
+&nbsp;
 
 # Dependency Property
 
@@ -69,4 +72,5 @@ John is assigned a property value, and he notices that this is value is for a pr
 Jane asked John, if he has a value for a property which she understands, John reads his notebook, and give Jane the value. Based on that, Jane can do something.
 
 Now replace John with Button class, Jane with Grid class, and the attached property with Grid.Row and Grid.Column.
+
 [Original Article](https://blogs.msdn.microsoft.com/helloworld/2010/06/25/understanding-wpf-dependency-property-and-attached-property/)
