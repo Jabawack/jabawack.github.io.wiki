@@ -5,6 +5,46 @@ the value of a DependencyProperty is **resolved dynamically** when calling the G
 
 The DependencyProperty is a property that **can** be bound **dynamically**
 
+	/// <summary>
+	/// Gets or sets the MyProperty value.
+	/// </summary>
+	public string MyProperty
+	{
+		get { return (string)GetValue(MyProperty); }
+		set { SetValue(MyProperty, value); }
+	}
+
+	/// <summary>
+	/// Dependency field of MyProperty property.
+	/// </summary>
+	public static readonly DependencyProperty MyPropertyProperty =
+			DependencyProperty.Register("MyProperty",
+					 typeof(string),
+					 typeof(MyControl),
+					 new PropertyMetadata(
+	new PropertyChangedCallback(OnMyPropertyPropertyChanged)));
+
+	private static void OnMyPropertyPropertyChanged(DependencyObject sender,
+				DependencyPropertyChangedEventArgs args)
+	{
+		MyControl myControl = (MyControl)sender;
+		myControl.OnMyPropertyChanged((string)args.NewValue);
+	}
+
+
+	/// <summary>
+	/// Event handler for the MyProperty property changed event.
+	/// </summary>
+	/// <param name="newMyPropertyValue">The new MyProperty value to set.</param>
+	protected virtual void OnCurrentRatingValueChanged(string newMyPropertyValue)
+	{
+		if (newMyPropertyValue.Length == 0)
+		{
+			throw new ArgumentException("MyProperty cannot be null.");
+		}
+	}
+
+
 # Dependency Property
 
 This is WPF property system, even though this is a property, it is not the same as regular property. The properties are not stored in an internal field, but it is stored in an internal storage system that stores per-instance value of the property.
