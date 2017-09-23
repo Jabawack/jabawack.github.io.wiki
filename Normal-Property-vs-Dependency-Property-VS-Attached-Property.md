@@ -1,4 +1,4 @@
-# Property vs Dependency Property
+# Property vs Dependency Property [Original Article](https://blogs.msdn.microsoft.com/cstein/2008/10/29/normal-properties-vs-dependency-properties/)
 the value of a normal .NET property is **read directly** from a private member in your class
 
 the value of a DependencyProperty is **resolved dynamically** when calling the GetValue() method that is inherited from DependencyObject.
@@ -44,7 +44,7 @@ The DependencyProperty is a property that **can** be bound **dynamically**
 		}
 	}
 
-
+[Original Article](https://blogs.msdn.microsoft.com/helloworld/2010/06/25/understanding-wpf-dependency-property-and-attached-property/)
 # Dependency Property
 
 This is WPF property system, even though this is a property, it is not the same as regular property. The properties are not stored in an internal field, but it is stored in an internal storage system that stores per-instance value of the property.
