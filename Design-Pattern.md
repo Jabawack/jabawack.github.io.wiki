@@ -1,3 +1,7 @@
+[Design Pattern](https://sourcemaking.com/design_patterns)
+
+***
+
 # Creational Pattern
 ## Singleton
 You might want to use the singleton pattern for classes that use an external resource, and there might be problems if multiple objects try to use that resource at the same time. For example, the file system, a database server, a web service, etc.
