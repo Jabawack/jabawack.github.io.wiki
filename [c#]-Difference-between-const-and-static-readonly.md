@@ -12,6 +12,8 @@ Therefore, readonly fields can have different values depending on the constructo
 A const field is a compile-time constant,
 the readonly field can be used for runtime constants as in the following [example](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/readonly)
 
+`public static readonly uint timeStamp = (uint)DateTime.Now.Ticks;`
+
 ***
 
 [Immutable](https://blogs.msdn.microsoft.com/ericlippert/2007/11/13/immutability-in-c-part-one-kinds-of-immutability/)
