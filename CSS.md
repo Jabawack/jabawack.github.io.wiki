@@ -29,3 +29,13 @@ width: 300px; height: 200px; padding: 20px; border: 5px solid black; margin: 15p
 => total width: 330px = 300px + 2 * 15px(margin left/right)
 => total height: 230px = 200px + 2 * 15px(margin top/bottom)
 ```
+
+[Eric Meyer’s “Reset CSS” 2.0](https://cssreset.com/scripts/eric-meyer-reset-css/)
+
+
+
+
+
+
+
+
