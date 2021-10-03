@@ -369,4 +369,13 @@ This is how to make alias for git log oneline, then you can just type git ls:
 git config — global alias.ls log --oneline
 ```
 
+```
+[alias]
+        ls = log --pretty=format:'%C(auto)%h%Creset %C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+        tree = log --graph --pretty=format:'%C(auto)%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+        back = checkout -
+        back2 = checkout @{-2}
+```
+
+
 Alias configurations are stored in ~/.gitconfig file
