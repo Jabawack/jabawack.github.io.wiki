@@ -1,3 +1,4 @@
+## Apply some colors to the ls command
 ```
 # ls alias
 alias ls='ls -GFh'
@@ -7,7 +8,7 @@ export CLICOLOR=1
 export LSCOLORS=ExFxBxDxCxegedabagacad
 ```
 
-**PS1**: the current prompt setting is stored in a shell variable called PS1
+## Customize PROMT
 ```
 # setup PROMPT_COMMAND, which gets run before each prompt is printed
 # save the return code for later use in my prompt
@@ -51,6 +52,7 @@ if [[ -n "$PS1" ]] ; then
 fi
 ```
 
+* PS1: the current prompt setting is stored in a shell variable called PS1
 * \u: Display the current username
 * \h: Display the hostname
 * \w: Print the full path
@@ -66,10 +68,10 @@ fi
 * \[\033[33;1m\]\w - full path with yellow
 
 
-**Color Scheme**
-* \e[ : Start color scheme
+### Color Scheme
+* \e[ == \[\033[ : Start color scheme
 * x;y : Color pair to use (x;y)
-* \e[m : Stop color scheme
+* m : Stop color scheme
 
 ```
 export COLOR_NC='\e[0m' # (No Color, = '\e[m') 
