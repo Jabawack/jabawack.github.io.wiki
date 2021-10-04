@@ -1,9 +1,8 @@
-Customize bash style
 ```
 # ls alias
 alias ls='ls -GFh'
 
-# color coding
+# ls color coding
 export CLICOLOR=1
 export LSCOLORS=ExFxBxDxCxegedabagacad
 ```
