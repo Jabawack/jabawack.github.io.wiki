@@ -21,7 +21,7 @@ git_branch() {
         git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/[\1]/'
 }
 status_color() {
-        [[ -n $(git status --porcelain=v2 2>/dev/null) ]] && echo 31 || echo 30
+        [[ -n $(git status --porcelain=v2 2>/dev/null) ]] && echo 31 || echo 0
 }
 
 ## simple PROMPT
