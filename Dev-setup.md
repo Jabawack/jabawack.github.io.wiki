@@ -33,25 +33,25 @@ And also:
 
 Install Pyenv
 
-`$  brew install pyenv`
+    $  brew install pyenv
 
 If you already have pyenv installed then you should also upgrade
 
-`$  brew upgrade pyenv`
+    $ brew upgrade pyenv
 
 Install the pythons we care about.  We want to install 3.10 as that is our AWS python version.  We can install our python as a non-system python so that we do not interfere with the normal system python on OSX.
 
 List the latest 3.10 released version (not the rc release candidate version)
 
-    $  pyenv install -l | grep 3\.10\.
+    $ pyenv install -l | grep 3\.10\.
     Available versions:
     ...
-      3.10.*
+      3.10.4
     ...
 
 Install the version
 
-`$  pyenv install 3.10.*`
+    $ pyenv install 3.10.4
 
 Make sure that the global python stays as system. DO NOT CHANGE IT
 
