@@ -4,17 +4,17 @@ This section contains one-time setup instructions, for getting ready for develop
 
 Install HomeBrew
 
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 
 If homebrew breaks while installing, see if /opt/homebrew exists. If it does, you may want to remove it with the following command and try again. 
 
-`sudo rm -rf /opt/homebrew`
+    sudo rm -rf /opt/homebrew
 
 After homebrew finishes installing, run the following two commands to add it to your PATH:
 
-    echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile
-    eval "$(/opt/homebrew/bin/brew shellenv)"
+    (echo; echo 'eval "$(/usr/local/bin/brew shellenv)"') >> /Users/tk/.bash_profile
+    eval "$(/usr/local/bin/brew shellenv)"
 
 
 
