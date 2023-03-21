@@ -1,3 +1,7 @@
+Change Host name on OS X
+
+    sudo scutil --set HostName rci
+
 Prerequisite Installations
 
 This section contains one-time setup instructions, for getting ready for development in Navigator.
@@ -81,21 +85,21 @@ Verify that you have global python set as system and our project python is set a
 
 Always run this after a python install, fixes the shims which intercept the python application call.
 
-`$ pyenv rehash`
+    $ pyenv rehash
 
 Add the pyenv initializer to whichever shell is being used.  Unless you have changed that it should be set to bash:
 
-`$ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile`
+    $ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 
 Install Pyenv-virtualenv
 
 Now we’ll install some additional tools which allow pyenv to work elegantly with [virtualenvs](https://virtualenv.pypa.io/en/latest/):
 
-`$ brew install pyenv-virtualenv pyenv-virtualenvwrapper`
+    $ brew install pyenv-virtualenv pyenv-virtualenvwrapper
 
 Add the following to .bash_profile
 
-`$ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile`
+    $ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile
 
 your .bash_profile should look like this now
 
@@ -115,17 +119,17 @@ Pyenv-virtualenv Commands
 
 Restart your terminal and create the virtualenv for our web project
 
-    $ pyenv virtualenv 3.10.* dev
-    Requirement already satisfied: setuptools in /Users/***/.pyenv/versions/3.10.*/envs/rciweb/lib/python3.10/site-packages
-    Requirement already satisfied: pip in /Users/***/.pyenv/versions/3.10.*/envs/rciweb/lib/python3.10/site-packages
+    $ pyenv virtualenv 3.10.4 dev
+    Requirement already satisfied: setuptools in /Users/***/.pyenv/versions/3.10.4/envs/dev/lib/python3.10/site-packages
+    Requirement already satisfied: pip in /Users/***/.pyenv/versions/3.10.4/envs/dev/lib/python3.10/site-packages
 
     $ pyenv virtualenvs
-      3.10.*/envs/dev (created from /Users/***/.pyenv/versions/3.10.*)
-      dev (created from /Users/***/.pyenv/versions/3.10.*)
+      3.10.4/envs/dev (created from /Users/***/.pyenv/versions/3.10.4)
+      dev (created from /Users/***/.pyenv/versions/3.10.4)
 
 In the future if you need to delete the virtualenv.
 
-`$ pyenv uninstall rciweb`
+    $ pyenv uninstall rciweb
 
 Activate and deactivate virtualenvs.
 
@@ -145,7 +149,7 @@ Check versions:
 
     $ pyenv versions
       system
-    * 3.10.* (set by /Users/***/.pyenv/version)
+    * 3.10.4 (set by /Users/***/.pyenv/version)
     # if it failed to set then you can manually force the setting if required
     $ echo "system" > ~/.pyenv/version
 
