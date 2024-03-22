@@ -6,6 +6,10 @@ Prerequisite Installations
 
 This section contains one-time setup instructions, for getting ready for development in Navigator.
 
+# Xcode
+```
+xcode-select --install
+```
 Install HomeBrew
 
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
