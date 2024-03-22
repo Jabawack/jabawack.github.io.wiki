@@ -1,8 +1,9 @@
-Change Host name on OS X
+# Change Host name on OS X
+```
+sudo scutil --set HostName rci
+```
 
-    sudo scutil --set HostName rci
-
-Prerequisite Installations
+# Prerequisite Installations
 
 This section contains one-time setup instructions, for getting ready for development in Navigator.
 
@@ -10,19 +11,21 @@ This section contains one-time setup instructions, for getting ready for develop
 ```
 xcode-select --install
 ```
-Install HomeBrew
 
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-
+# Install HomeBrew
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
 If homebrew breaks while installing, see if /opt/homebrew exists. If it does, you may want to remove it with the following command and try again. 
-
-    sudo rm -rf /opt/homebrew
+```
+sudo rm -rf /opt/homebrew
+```
 
 After homebrew finishes installing, run the following two commands to add it to your PATH:
-
-    (echo; echo 'eval "$(/usr/local/bin/brew shellenv)"') >> /Users/tk/.bash_profile
-    eval "$(/usr/local/bin/brew shellenv)"
+```
+(echo; echo 'eval "$(/usr/local/bin/brew shellenv)"') >> /Users/tk/.bash_profile
+eval "$(/usr/local/bin/brew shellenv)"
 
 
 
@@ -39,32 +42,37 @@ And also:
     export BASH_SILENCE_DEPRECATION_WARNING=1
     $ echo 'export BASH_SILENCE_DEPRECATION_WARNING=1' >> ~/.bash_profile
 
-Install Pyenv
-
-    $  brew install pyenv
+# Install Pyenv
+```
+brew install pyenv
+```
 
 If you already have pyenv installed then you should also upgrade
-
-    $ brew upgrade pyenv
+```
+brew upgrade pyenv
+```
 
 Install the pythons we care about.  We want to install 3.10 as that is our AWS python version.  We can install our python as a non-system python so that we do not interfere with the normal system python on OSX.
 
 List the latest 3.10 released version (not the rc release candidate version)
-
-    $ pyenv install -l | grep 3\.10\.
+```
+pyenv install -l | grep 3\.10\.
     Available versions:
     ...
       3.10.4
     ...
+```
 
 Install the version
-
-    $ pyenv install 3.10.4
+```
+pyenv install 3.10.4
+```
 
 Make sure that the global python stays as system. DO NOT CHANGE IT
-
-    $ pyenv global
+```
+pyenv global
     system
+```
 
 Verify that you have global python set as system and our project python is set as 3.8.12
 
