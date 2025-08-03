@@ -1,3 +1,4 @@
+```
 # ls alias
 alias ls='ls -GFh'
 
@@ -41,3 +42,4 @@ if [[ -n "$PROMPT" ]] ; then
   PROMPT+='${NEW_LINE}${HISTORY} ${CURRENT_DIRECTORY} %F{$(status_color)}$(git_branch)%f %# '
   #PROMPT+='${NEW_LINE}${HISTORY} ${CURRENT_DIRECTORY} ${GIT_BRANCH} %# '
 fi
+```
